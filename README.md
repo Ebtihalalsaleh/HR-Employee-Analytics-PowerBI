@@ -52,7 +52,7 @@ Provides additional departmental insights through interactive report tooltips.
 ## Dashboard Demo
 Watch the demo to explore the dashboard navigation, interactive visuals, and custom tooltips.
 
-[Watch Dashboard Demo](HR-Dashboard-Demo.Mp4)
+[Watch Dashboard Demo](./HR-Dashboard-Demo.Mp4)
 
 ## Author
 Ebtihal Al Saleh
