@@ -47,7 +47,7 @@ Highlights employee performance, attrition, and employment status.
 ### 4. Department Tooltip
 Provides additional departmental insights through interactive report tooltips.
 
-![Department Tooltip](Departmen-tooltip.png-04.png)
+![Department Tooltip](Departmen-toolttip.png-04.png)
 
 ## Dashboard Demo
 Watch the demo to explore the dashboard navigation, interactive visuals, and custom tooltips.
